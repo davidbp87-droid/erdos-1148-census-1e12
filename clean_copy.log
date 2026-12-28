@@ -1,0 +1,17 @@
+direct_upto=100488 exceptions=77 largest=6563
+kmax=9999 dmax_max=5119488 sieve_cpu=0.0s
+counts r=24974878 j1=5093763 j3=1313696 j5=388871 j7=146932 j9=52011 j11=21303 j13=9471 j15=4203 candidates=4203 fallback=0 checkpoint_1e10=0
+witness_j: 17:2293 19:973 21:467 23:252 25:103 27:54 29:36 31:10 33:6 35:2 37:3 39:4
+witness_fnv1a64=ffcb20b1ce4d5389
+total_exceptions=77 largest=6563 X=100000000 cpu=0.0s
+alt counts r=24974878 j1=5093763 j3=1313696 j5=388871 j7=146932 j9=52011 j11=21303 j13=9471 j15=4203 candidates=4203 unwitnessed=0
+alt witness_j: 17:2293 19:973 21:467 23:252 25:103 27:54 29:36 31:10 33:6 35:2 37:3 39:4
+alt witness_fnv1a64=ffcb20b1ce4d5389
+census vs alt at 1e8: counts, witness_j, hash IDENTICAL
+brute exceptions <=3000: 71 [3, 6, 11, 15, 22, 27, 35, 38, 42, 55, 59, 66, 78, 83, 87, 95, 110, 118, 123, 131, 143, 150, 187, 210, 222, 227, 255, 262, 266, 278, 299, 303, 323, 326, 395, 402, 447, 483, 502, 551, 563, 590, 618, 635, 678, 735, 755, 838, 843, 867, 902, 930, 942, 1003, 1007, 1034, 1091, 1162, 1190, 1295, 1326, 1482, 1523, 1770, 1790, 2067, 2103, 2407, 2483, 2598, 2782]
+witness 6564: (2, 81, 1) negative controls PASS
+shift criterion equivalence: 4000 random trials PASS
+census1e12_exceptions.txt exceptions: 77 largest: 6563
+exceptions file brute-checked PASS
+VERIFY PASS
+RUN.SH PASS
